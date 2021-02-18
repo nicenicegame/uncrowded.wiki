@@ -8,3 +8,5 @@
 8. The hardware has an alarm system when there are too many people in each room.
 9. The hardware has an LCD screen showing the number of people in each room.
 10. The hardware has the door from the micro servo to prohibit the maximum number of people entering.
+11. The hardware has a fire alarm.
+12. The hardware has an anti-theft system.
